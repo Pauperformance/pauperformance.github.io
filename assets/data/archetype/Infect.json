@@ -21,7 +21,7 @@
         "Aggro"
     ],
     "last_appearance": {
-        "date": "2026-11-26",
+        "date": "2026-11-28",
         "metagame": {
             "date": "2026-11-13",
             "decks": null,
@@ -25770,11 +25770,17 @@
             },
             "148": {
                 "main": {
+                    "Apostle's Blessing": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
                     "Blight Mamba": [
-                        4,
-                        4,
-                        2,
-                        2
+                        5,
+                        5,
+                        3,
+                        3
                     ],
                     "Blighted Agent": [
                         2,
@@ -25794,10 +25800,10 @@
                         4
                     ],
                     "Escape Tunnel": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Foreboding Landscape": [
                         2,
@@ -25805,27 +25811,42 @@
                         2
                     ],
                     "Forest": [
-                        4,
-                        4,
-                        4,
-                        4,
-                        4,
-                        4,
-                        4,
-                        4,
-                        2
+                        5,
+                        5,
+                        5,
+                        5,
+                        5,
+                        5,
+                        5,
+                        5,
+                        3,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Giant Growth": [
+                        1,
+                        1
                     ],
                     "Glistener Elf": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Go Forth": [
                         4,
                         4,
                         4,
                         4
+                    ],
+                    "Groundswell": [
+                        1,
+                        1,
+                        1,
+                        1
                     ],
                     "Hickory Woodlot": [
                         2,
@@ -25834,10 +25855,10 @@
                         2
                     ],
                     "Ichorclaw Myr": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Island": [
                         2,
@@ -25856,35 +25877,37 @@
                         2
                     ],
                     "Might of Old Krosa": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Mutagenic Growth": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Rancor": [
-                        2,
-                        2,
-                        2
+                        3,
+                        3,
+                        3,
+                        1
                     ],
                     "Seal of Strength": [
                         2
                     ],
                     "Snakeskin Veil": [
-                        4,
-                        4,
-                        4,
-                        4
+                        5,
+                        5,
+                        5,
+                        5
                     ],
                     "Vines of Vastwood": [
-                        4,
-                        4,
-                        2
+                        5,
+                        5,
+                        3,
+                        1
                     ]
                 },
                 "side": {
@@ -25901,15 +25924,30 @@
                         2,
                         2
                     ],
+                    "Feed the Clan": [
+                        1,
+                        1
+                    ],
+                    "Fog": [
+                        1,
+                        1,
+                        1
+                    ],
                     "Gut Shot": [
                         2,
                         2,
                         2
                     ],
                     "Nature's Claim": [
-                        2,
-                        2,
-                        2
+                        3,
+                        3,
+                        3,
+                        1
+                    ],
+                    "Ram Through": [
+                        1,
+                        1,
+                        1
                     ],
                     "Relic of Progenitus": [
                         2,
@@ -25931,6 +25969,11 @@
                     ],
                     "Tamiyo's Safekeeping": [
                         2
+                    ],
+                    "Tormod's Crypt": [
+                        1,
+                        1,
+                        1
                     ],
                     "Vines of Vastwood": [
                         4,
@@ -28388,7 +28431,7 @@
                 "type_line": "Creature \u2014 Wolf"
             }
         },
-        "decks": 42,
+        "decks": 43,
         "ended_by_bans": [],
         "era_end": null,
         "era_start": {
@@ -28400,17 +28443,17 @@
             "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
         },
         "first_date": "2026-08-15",
-        "last_date": "2026-11-26",
+        "last_date": "2026-11-28",
         "later_decks": 0,
         "main": [
             {
                 "at_least": [
-                    0.976,
-                    0.976,
-                    0.976,
-                    0.976
+                    0.977,
+                    0.977,
+                    0.977,
+                    0.977
                 ],
-                "average": 10.0,
+                "average": 10.1,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/294/forest",
                 "name": "Forest",
@@ -28422,9 +28465,9 @@
             {
                 "at_least": [
                     1.0,
-                    0.952,
-                    0.881,
-                    0.857
+                    0.953,
+                    0.884,
+                    0.86
                 ],
                 "average": 3.7,
                 "banned": false,
@@ -28439,8 +28482,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.952,
-                    0.881
+                    0.953,
+                    0.884
                 ],
                 "average": 3.8,
                 "banned": false,
@@ -28472,7 +28515,7 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.952
+                    0.953
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -28487,8 +28530,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.976,
-                    0.952
+                    0.977,
+                    0.953
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -28501,10 +28544,10 @@
             },
             {
                 "at_least": [
-                    0.976,
-                    0.976,
-                    0.976,
-                    0.952
+                    0.977,
+                    0.977,
+                    0.977,
+                    0.953
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -28517,10 +28560,10 @@
             },
             {
                 "at_least": [
-                    0.952,
-                    0.952,
-                    0.905,
-                    0.905
+                    0.953,
+                    0.953,
+                    0.907,
+                    0.907
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -28533,10 +28576,10 @@
             },
             {
                 "at_least": [
-                    0.952,
-                    0.929,
-                    0.929,
-                    0.81
+                    0.953,
+                    0.93,
+                    0.93,
+                    0.814
                 ],
                 "average": 3.8,
                 "banned": false,
@@ -28549,10 +28592,10 @@
             },
             {
                 "at_least": [
-                    0.905,
-                    0.905,
-                    0.905,
-                    0.857
+                    0.884,
+                    0.884,
+                    0.884,
+                    0.837
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -28565,10 +28608,10 @@
             },
             {
                 "at_least": [
-                    0.643,
-                    0.643,
-                    0.643,
-                    0.548
+                    0.628,
+                    0.628,
+                    0.628,
+                    0.535
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -28581,10 +28624,10 @@
             },
             {
                 "at_least": [
-                    0.619,
-                    0.619,
-                    0.619,
-                    0.619
+                    0.605,
+                    0.605,
+                    0.605,
+                    0.605
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -28597,10 +28640,10 @@
             },
             {
                 "at_least": [
-                    0.952,
-                    0.905,
-                    0.524,
-                    0.167
+                    0.953,
+                    0.907,
+                    0.535,
+                    0.186
                 ],
                 "average": 2.7,
                 "banned": false,
@@ -28613,10 +28656,10 @@
             },
             {
                 "at_least": [
-                    0.643,
-                    0.643,
-                    0.595,
-                    0.5
+                    0.628,
+                    0.628,
+                    0.581,
+                    0.488
                 ],
                 "average": 3.7,
                 "banned": false,
@@ -28629,10 +28672,10 @@
             },
             {
                 "at_least": [
-                    0.667,
-                    0.452,
-                    0.333,
-                    0.238
+                    0.651,
+                    0.442,
+                    0.326,
+                    0.233
                 ],
                 "average": 2.5,
                 "banned": false,
@@ -28645,12 +28688,12 @@
             },
             {
                 "at_least": [
-                    0.429,
-                    0.238,
-                    0.024,
-                    0.0
+                    0.442,
+                    0.256,
+                    0.047,
+                    0.023
                 ],
-                "average": 1.6,
+                "average": 1.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/nph/2/apostles-blessing",
                 "name": "Apostle's Blessing",
@@ -28661,10 +28704,10 @@
             },
             {
                 "at_least": [
-                    0.119,
-                    0.119,
-                    0.119,
-                    0.119
+                    0.116,
+                    0.116,
+                    0.116,
+                    0.116
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -28677,8 +28720,24 @@
             },
             {
                 "at_least": [
-                    0.119,
-                    0.095,
+                    0.116,
+                    0.116,
+                    0.047,
+                    0.047
+                ],
+                "average": 2.8,
+                "banned": false,
+                "link": "https://scryfall.com/card/wwk/104/groundswell",
+                "name": "Groundswell",
+                "preview": "https://cards.scryfall.io/normal/front/4/c/4ca76e9a-672f-49eb-86c6-00fac60d3065.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.116,
+                    0.093,
                     0.0,
                     0.0
                 ],
@@ -28693,10 +28752,10 @@
             },
             {
                 "at_least": [
-                    0.119,
-                    0.119,
-                    0.095,
-                    0.095
+                    0.116,
+                    0.116,
+                    0.093,
+                    0.093
                 ],
                 "average": 3.6,
                 "banned": false,
@@ -28709,9 +28768,9 @@
             },
             {
                 "at_least": [
-                    0.095,
-                    0.095,
-                    0.095,
+                    0.093,
+                    0.093,
+                    0.093,
                     0.0
                 ],
                 "average": 3.0,
@@ -28725,23 +28784,7 @@
             },
             {
                 "at_least": [
-                    0.095,
-                    0.095,
-                    0.024,
-                    0.024
-                ],
-                "average": 2.5,
-                "banned": false,
-                "link": "https://scryfall.com/card/wwk/104/groundswell",
-                "name": "Groundswell",
-                "preview": "https://cards.scryfall.io/normal/front/4/c/4ca76e9a-672f-49eb-86c6-00fac60d3065.jpg",
-                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
-                "type_line": "Instant",
-                "typical": 0
-            },
-            {
-                "at_least": [
-                    0.071,
+                    0.07,
                     0.0,
                     0.0,
                     0.0
@@ -28759,7 +28802,7 @@
         "metagames": [
             {
                 "date": "2026-11-13",
-                "decks": 4,
+                "decks": 5,
                 "label": "trk",
                 "metagame": "148",
                 "name": "Star Trek",
@@ -28802,10 +28845,10 @@
         "side": [
             {
                 "at_least": [
-                    0.881,
-                    0.833,
-                    0.762,
-                    0.119
+                    0.86,
+                    0.814,
+                    0.744,
+                    0.116
                 ],
                 "average": 2.9,
                 "banned": false,
@@ -28818,10 +28861,10 @@
             },
             {
                 "at_least": [
-                    0.786,
-                    0.738,
-                    0.548,
-                    0.214
+                    0.791,
+                    0.744,
+                    0.558,
+                    0.233
                 ],
                 "average": 2.9,
                 "banned": false,
@@ -28834,10 +28877,10 @@
             },
             {
                 "at_least": [
-                    0.476,
-                    0.405,
-                    0.238,
-                    0.024
+                    0.465,
+                    0.395,
+                    0.233,
+                    0.023
                 ],
                 "average": 2.4,
                 "banned": false,
@@ -28850,8 +28893,8 @@
             },
             {
                 "at_least": [
-                    0.405,
-                    0.405,
+                    0.395,
+                    0.395,
                     0.0,
                     0.0
                 ],
@@ -28866,10 +28909,10 @@
             },
             {
                 "at_least": [
-                    0.357,
-                    0.333,
-                    0.048,
-                    0.048
+                    0.349,
+                    0.326,
+                    0.047,
+                    0.047
                 ],
                 "average": 2.2,
                 "banned": false,
@@ -28882,7 +28925,7 @@
             },
             {
                 "at_least": [
-                    0.429,
+                    0.419,
                     0.0,
                     0.0,
                     0.0
@@ -28898,8 +28941,8 @@
             },
             {
                 "at_least": [
-                    0.429,
-                    0.214,
+                    0.419,
+                    0.209,
                     0.0,
                     0.0
                 ],
@@ -28914,9 +28957,9 @@
             },
             {
                 "at_least": [
-                    0.405,
-                    0.214,
-                    0.071,
+                    0.395,
+                    0.209,
+                    0.07,
                     0.0
                 ],
                 "average": 1.7,
@@ -28930,10 +28973,10 @@
             },
             {
                 "at_least": [
-                    0.262,
-                    0.167,
-                    0.048,
-                    0.024
+                    0.256,
+                    0.163,
+                    0.047,
+                    0.023
                 ],
                 "average": 1.9,
                 "banned": false,
@@ -28946,9 +28989,9 @@
             },
             {
                 "at_least": [
-                    0.262,
-                    0.238,
-                    0.071,
+                    0.256,
+                    0.233,
+                    0.07,
                     0.0
                 ],
                 "average": 2.2,
@@ -28962,10 +29005,10 @@
             },
             {
                 "at_least": [
-                    0.238,
-                    0.238,
-                    0.119,
-                    0.048
+                    0.233,
+                    0.233,
+                    0.116,
+                    0.047
                 ],
                 "average": 2.7,
                 "banned": false,
@@ -28978,12 +29021,12 @@
             },
             {
                 "at_least": [
-                    0.214,
-                    0.071,
-                    0.024,
+                    0.233,
+                    0.093,
+                    0.047,
                     0.0
                 ],
-                "average": 1.4,
+                "average": 1.6,
                 "banned": false,
                 "link": "https://scryfall.com/card/chr/109/tormods-crypt",
                 "name": "Tormod's Crypt",
@@ -28994,9 +29037,9 @@
             },
             {
                 "at_least": [
-                    0.19,
-                    0.167,
-                    0.095,
+                    0.186,
+                    0.163,
+                    0.093,
                     0.0
                 ],
                 "average": 2.4,
@@ -29010,12 +29053,12 @@
             },
             {
                 "at_least": [
-                    0.143,
-                    0.071,
-                    0.0,
+                    0.163,
+                    0.093,
+                    0.023,
                     0.0
                 ],
-                "average": 1.5,
+                "average": 1.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/iko/170/ram-through",
                 "name": "Ram Through",
@@ -29026,9 +29069,9 @@
             },
             {
                 "at_least": [
-                    0.143,
-                    0.071,
-                    0.048,
+                    0.14,
+                    0.07,
+                    0.047,
                     0.0
                 ],
                 "average": 1.8,
@@ -29042,10 +29085,10 @@
             },
             {
                 "at_least": [
-                    0.119,
-                    0.119,
-                    0.071,
-                    0.048
+                    0.116,
+                    0.116,
+                    0.07,
+                    0.047
                 ],
                 "average": 3.0,
                 "banned": false,
@@ -29058,7 +29101,7 @@
             },
             {
                 "at_least": [
-                    0.119,
+                    0.116,
                     0.0,
                     0.0,
                     0.0
@@ -29074,9 +29117,9 @@
             },
             {
                 "at_least": [
-                    0.119,
-                    0.119,
-                    0.024,
+                    0.116,
+                    0.116,
+                    0.023,
                     0.0
                 ],
                 "average": 2.2,
@@ -29090,7 +29133,7 @@
             },
             {
                 "at_least": [
-                    0.119,
+                    0.116,
                     0.0,
                     0.0,
                     0.0
@@ -29106,8 +29149,8 @@
             },
             {
                 "at_least": [
-                    0.095,
-                    0.048,
+                    0.093,
+                    0.047,
                     0.0,
                     0.0
                 ],
@@ -29122,12 +29165,12 @@
             },
             {
                 "at_least": [
-                    0.071,
-                    0.0,
-                    0.0,
+                    0.093,
+                    0.023,
+                    0.023,
                     0.0
                 ],
-                "average": 1.0,
+                "average": 1.5,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/193/fog",
                 "name": "Fog",
@@ -30231,7 +30274,7 @@
             },
             {
                 "date": "2026-11-13",
-                "decks": 4,
+                "decks": 5,
                 "label": "trk",
                 "metagame": "148",
                 "name": "Star Trek",
