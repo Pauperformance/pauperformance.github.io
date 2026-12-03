@@ -24,13 +24,13 @@
         "Midrange"
     ],
     "last_appearance": {
-        "date": "2026-10-22",
+        "date": "2026-11-28",
         "metagame": {
-            "date": "2026-10-02",
+            "date": "2026-11-13",
             "decks": null,
-            "label": "fra",
-            "metagame": "147",
-            "name": "Reality Fracture",
+            "label": "trk",
+            "metagame": "148",
+            "name": "Star Trek",
             "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
         },
         "py/object": "pauperformance_bot.entity.api.archetype.Appearance"
@@ -11386,6 +11386,147 @@
                         1
                     ]
                 }
+            },
+            "148": {
+                "main": {
+                    "Battle Screech": [
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Boros Garrison": [
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Cast into the Fire": [
+                        2
+                    ],
+                    "Faithless Looting": [
+                        2,
+                        2
+                    ],
+                    "Leonardo, Big Brother": [
+                        2
+                    ],
+                    "Lightning Bolt": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Lunarch Veteran": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Mountain": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Novice Inspector": [
+                        2,
+                        2,
+                        2,
+                        1
+                    ],
+                    "Plains": [
+                        2,
+                        2,
+                        2,
+                        2,
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Prismatic Strands": [
+                        2,
+                        2,
+                        2
+                    ],
+                    "Pursue the Past": [
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Rally the Peasants": [
+                        2,
+                        2,
+                        1
+                    ],
+                    "Sazacap's Brew": [
+                        2
+                    ],
+                    "Shattered Landscape": [
+                        2
+                    ],
+                    "Sneaky Snacker": [
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Thraben Charm": [
+                        2,
+                        2
+                    ],
+                    "Thraben Inspector": [
+                        2,
+                        2,
+                        2,
+                        2
+                    ],
+                    "Thrilling Discovery": [
+                        2
+                    ],
+                    "Vision of Love": [
+                        2,
+                        2
+                    ],
+                    "Wind-Scarred Crag": [
+                        2,
+                        2,
+                        2
+                    ]
+                },
+                "side": {
+                    "Cast into the Fire": [
+                        2,
+                        2
+                    ],
+                    "Electrickery": [
+                        2,
+                        2
+                    ],
+                    "Hallow": [
+                        2,
+                        2
+                    ],
+                    "Prismatic Strands": [
+                        2
+                    ],
+                    "Red Elemental Blast": [
+                        2,
+                        2,
+                        2,
+                        1
+                    ],
+                    "Return to Dust": [
+                        2
+                    ],
+                    "Thraben Charm": [
+                        2,
+                        1
+                    ],
+                    "Vandalblast": [
+                        2,
+                        2
+                    ]
+                }
             }
         },
         "cards": {
@@ -12391,6 +12532,12 @@
                 "preview": "https://cards.scryfall.io/normal/front/b/e/be892d73-d1f4-4c36-b674-01ae21ff1484.jpg",
                 "type_line": "Artifact \u2014 Equipment"
             },
+            "Vision of Love": {
+                "banned": false,
+                "link": "https://scryfall.com/card/msh/158/vision-of-love",
+                "preview": "https://cards.scryfall.io/normal/front/5/6/5604cee1-a2ea-48ed-88f4-6878bd053fc8.jpg",
+                "type_line": "Instant"
+            },
             "Voldaren Epicure": {
                 "banned": false,
                 "link": "https://scryfall.com/card/vow/182/voldaren-epicure",
@@ -12410,12 +12557,12 @@
                 "type_line": "Land"
             }
         },
-        "decks": 54,
+        "decks": 56,
         "ended_by_bans": [],
         "era_end": null,
         "era_start": null,
         "first_date": "2026-03-11",
-        "last_date": "2026-10-22",
+        "last_date": "2026-11-28",
         "later_decks": 0,
         "main": [
             {
@@ -12454,8 +12601,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.833,
-                    0.722
+                    0.839,
+                    0.732
                 ],
                 "average": 3.6,
                 "banned": false,
@@ -12470,10 +12617,10 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.981,
-                    0.685
+                    0.982,
+                    0.661
                 ],
-                "average": 3.7,
+                "average": 3.6,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/161/lightning-bolt",
                 "name": "Lightning Bolt",
@@ -12487,7 +12634,7 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.722
+                    0.696
                 ],
                 "average": 3.7,
                 "banned": false,
@@ -12503,7 +12650,7 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.981
+                    0.982
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -12516,10 +12663,10 @@
             },
             {
                 "at_least": [
-                    0.963,
-                    0.963,
-                    0.704,
-                    0.556
+                    0.964,
+                    0.964,
+                    0.714,
+                    0.554
                 ],
                 "average": 3.3,
                 "banned": false,
@@ -12532,26 +12679,10 @@
             },
             {
                 "at_least": [
-                    0.852,
-                    0.815,
-                    0.722,
-                    0.481
-                ],
-                "average": 3.4,
-                "banned": false,
-                "link": "https://scryfall.com/card/stx/243/thrilling-discovery",
-                "name": "Thrilling Discovery",
-                "preview": "https://cards.scryfall.io/normal/front/b/a/bac1f45e-1884-490e-a94f-f7d312f0e229.jpg",
-                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
-                "type_line": "Sorcery",
-                "typical": 4
-            },
-            {
-                "at_least": [
-                    0.556,
-                    0.537,
-                    0.537,
-                    0.537
+                    0.571,
+                    0.554,
+                    0.554,
+                    0.554
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -12564,10 +12695,10 @@
             },
             {
                 "at_least": [
-                    0.537,
-                    0.537,
-                    0.537,
-                    0.537
+                    0.554,
+                    0.554,
+                    0.554,
+                    0.554
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -12582,8 +12713,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.537,
-                    0.407
+                    0.518,
+                    0.393
                 ],
                 "average": 2.9,
                 "banned": false,
@@ -12598,8 +12729,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.981,
-                    0.037
+                    0.982,
+                    0.036
                 ],
                 "average": 3.0,
                 "banned": false,
@@ -12614,8 +12745,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.963,
-                    0.407
+                    0.964,
+                    0.393
                 ],
                 "average": 3.4,
                 "banned": false,
@@ -12630,10 +12761,10 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.944,
-                    0.019
+                    0.929,
+                    0.018
                 ],
-                "average": 3.0,
+                "average": 2.9,
                 "banned": false,
                 "link": "https://scryfall.com/card/ema/25/rally-the-peasants",
                 "name": "Rally the Peasants",
@@ -12644,10 +12775,26 @@
             },
             {
                 "at_least": [
+                    0.857,
+                    0.786,
+                    0.696,
+                    0.464
+                ],
+                "average": 3.3,
+                "banned": false,
+                "link": "https://scryfall.com/card/stx/243/thrilling-discovery",
+                "name": "Thrilling Discovery",
+                "preview": "https://cards.scryfall.io/normal/front/b/a/bac1f45e-1884-490e-a94f-f7d312f0e229.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Sorcery",
+                "typical": 3
+            },
+            {
+                "at_least": [
                     1.0,
-                    0.963,
-                    0.444,
-                    0.204
+                    0.964,
+                    0.429,
+                    0.196
                 ],
                 "average": 2.6,
                 "banned": false,
@@ -12660,10 +12807,10 @@
             },
             {
                 "at_least": [
-                    0.87,
-                    0.463,
-                    0.296,
-                    0.074
+                    0.875,
+                    0.482,
+                    0.321,
+                    0.071
                 ],
                 "average": 2.0,
                 "banned": false,
@@ -12672,14 +12819,14 @@
                 "preview": "https://cards.scryfall.io/normal/front/3/b/3b296781-78ac-411f-88fc-2d924ad22986.jpg",
                 "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
                 "type_line": "Land",
-                "typical": 1
+                "typical": 2
             },
             {
                 "at_least": [
-                    0.519,
-                    0.444,
-                    0.185,
-                    0.13
+                    0.5,
+                    0.429,
+                    0.179,
+                    0.125
                 ],
                 "average": 2.5,
                 "banned": false,
@@ -12692,10 +12839,10 @@
             },
             {
                 "at_least": [
-                    0.444,
-                    0.444,
-                    0.444,
-                    0.444
+                    0.429,
+                    0.429,
+                    0.429,
+                    0.429
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -12708,12 +12855,12 @@
             },
             {
                 "at_least": [
-                    0.278,
-                    0.259,
-                    0.019,
+                    0.304,
+                    0.25,
+                    0.018,
                     0.0
                 ],
-                "average": 2.0,
+                "average": 1.9,
                 "banned": false,
                 "link": "https://scryfall.com/card/tmt/14/leonardo-big-brother",
                 "name": "Leonardo, Big Brother",
@@ -12724,7 +12871,7 @@
             },
             {
                 "at_least": [
-                    0.222,
+                    0.214,
                     0.0,
                     0.0,
                     0.0
@@ -12740,10 +12887,10 @@
             },
             {
                 "at_least": [
-                    0.204,
-                    0.204,
-                    0.13,
-                    0.074
+                    0.196,
+                    0.196,
+                    0.125,
+                    0.071
                 ],
                 "average": 3.0,
                 "banned": false,
@@ -12756,12 +12903,12 @@
             },
             {
                 "at_least": [
-                    0.148,
-                    0.13,
-                    0.111,
-                    0.056
+                    0.179,
+                    0.125,
+                    0.107,
+                    0.054
                 ],
-                "average": 3.0,
+                "average": 2.6,
                 "banned": false,
                 "link": "https://scryfall.com/card/mh3/226/shattered-landscape",
                 "name": "Shattered Landscape",
@@ -12772,10 +12919,10 @@
             },
             {
                 "at_least": [
-                    0.13,
-                    0.13,
-                    0.13,
-                    0.13
+                    0.125,
+                    0.125,
+                    0.125,
+                    0.125
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -12788,8 +12935,8 @@
             },
             {
                 "at_least": [
-                    0.111,
-                    0.111,
+                    0.107,
+                    0.107,
                     0.0,
                     0.0
                 ],
@@ -12804,10 +12951,10 @@
             },
             {
                 "at_least": [
-                    0.111,
-                    0.111,
-                    0.111,
-                    0.019
+                    0.107,
+                    0.107,
+                    0.107,
+                    0.018
                 ],
                 "average": 3.2,
                 "banned": false,
@@ -12817,9 +12964,33 @@
                 "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
                 "type_line": "Creature \u2014 Kor Soldier",
                 "typical": 0
+            },
+            {
+                "at_least": [
+                    0.071,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "average": 1.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/blb/151/sazacaps-brew",
+                "name": "Sazacap's Brew",
+                "preview": "https://cards.scryfall.io/normal/front/6/d/6d963080-b3ec-467d-82f7-39db6ecd6bbc.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
             }
         ],
         "metagames": [
+            {
+                "date": "2026-11-13",
+                "decks": 2,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
             {
                 "date": "2026-10-02",
                 "decks": 3,
@@ -12897,10 +13068,10 @@
         "side": [
             {
                 "at_least": [
-                    0.944,
-                    0.944,
-                    0.833,
-                    0.519
+                    0.911,
+                    0.911,
+                    0.804,
+                    0.5
                 ],
                 "average": 3.4,
                 "banned": false,
@@ -12913,12 +13084,12 @@
             },
             {
                 "at_least": [
-                    0.963,
-                    0.963,
-                    0.148,
+                    0.964,
+                    0.964,
+                    0.143,
                     0.0
                 ],
-                "average": 2.2,
+                "average": 2.1,
                 "banned": false,
                 "link": "https://scryfall.com/card/rtr/93/electrickery",
                 "name": "Electrickery",
@@ -12929,10 +13100,10 @@
             },
             {
                 "at_least": [
-                    0.722,
-                    0.537,
-                    0.37,
-                    0.222
+                    0.696,
+                    0.518,
+                    0.357,
+                    0.214
                 ],
                 "average": 2.6,
                 "banned": false,
@@ -12945,12 +13116,12 @@
             },
             {
                 "at_least": [
-                    0.593,
-                    0.574,
-                    0.444,
-                    0.074
+                    0.607,
+                    0.589,
+                    0.464,
+                    0.089
                 ],
-                "average": 2.8,
+                "average": 2.9,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/169/red-elemental-blast",
                 "name": "Red Elemental Blast",
@@ -12961,9 +13132,9 @@
             },
             {
                 "at_least": [
-                    0.574,
-                    0.537,
-                    0.093,
+                    0.554,
+                    0.518,
+                    0.089,
                     0.0
                 ],
                 "average": 2.1,
@@ -12977,8 +13148,8 @@
             },
             {
                 "at_least": [
-                    0.593,
-                    0.074,
+                    0.607,
+                    0.089,
                     0.0,
                     0.0
                 ],
@@ -12993,8 +13164,8 @@
             },
             {
                 "at_least": [
-                    0.574,
-                    0.019,
+                    0.554,
+                    0.018,
                     0.0,
                     0.0
                 ],
@@ -13009,7 +13180,7 @@
             },
             {
                 "at_least": [
-                    0.444,
+                    0.464,
                     0.0,
                     0.0,
                     0.0
@@ -13025,9 +13196,9 @@
             },
             {
                 "at_least": [
-                    0.426,
-                    0.407,
-                    0.019,
+                    0.446,
+                    0.429,
+                    0.018,
                     0.0
                 ],
                 "average": 2.0,
@@ -13041,9 +13212,9 @@
             },
             {
                 "at_least": [
-                    0.222,
-                    0.222,
-                    0.056,
+                    0.25,
+                    0.25,
+                    0.054,
                     0.0
                 ],
                 "average": 2.2,
@@ -13057,7 +13228,7 @@
             },
             {
                 "at_least": [
-                    0.13,
+                    0.125,
                     0.0,
                     0.0,
                     0.0
@@ -13073,8 +13244,8 @@
             },
             {
                 "at_least": [
-                    0.13,
-                    0.074,
+                    0.125,
+                    0.071,
                     0.0,
                     0.0
                 ],
@@ -13089,8 +13260,8 @@
             },
             {
                 "at_least": [
-                    0.111,
-                    0.111,
+                    0.107,
+                    0.107,
                     0.0,
                     0.0
                 ],
@@ -13105,10 +13276,10 @@
             },
             {
                 "at_least": [
-                    0.074,
-                    0.074,
-                    0.056,
-                    0.019
+                    0.071,
+                    0.071,
+                    0.054,
+                    0.018
                 ],
                 "average": 3.0,
                 "banned": false,
@@ -13121,9 +13292,9 @@
             },
             {
                 "at_least": [
-                    0.074,
-                    0.074,
-                    0.019,
+                    0.071,
+                    0.071,
+                    0.018,
                     0.0
                 ],
                 "average": 2.2,
@@ -13137,8 +13308,24 @@
             },
             {
                 "at_least": [
-                    0.056,
-                    0.056,
+                    0.071,
+                    0.054,
+                    0.0,
+                    0.0
+                ],
+                "average": 1.8,
+                "banned": false,
+                "link": "https://scryfall.com/card/slz/69/vandalblast",
+                "name": "Vandalblast",
+                "preview": "https://cards.scryfall.io/normal/front/0/5/055396fd-8051-4fb4-8beb-a53abeb0ac10.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Sorcery",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.054,
+                    0.054,
                     0.0,
                     0.0
                 ],
@@ -13153,8 +13340,8 @@
             },
             {
                 "at_least": [
-                    0.056,
-                    0.037,
+                    0.054,
+                    0.036,
                     0.0,
                     0.0
                 ],
@@ -13169,8 +13356,8 @@
             },
             {
                 "at_least": [
-                    0.056,
-                    0.019,
+                    0.054,
+                    0.018,
                     0.0,
                     0.0
                 ],
@@ -13185,8 +13372,24 @@
             },
             {
                 "at_least": [
-                    0.056,
-                    0.019,
+                    0.054,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "average": 1.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/slz/8/return-to-dust",
+                "name": "Return to Dust",
+                "preview": "https://cards.scryfall.io/normal/front/a/9/a96098c8-dc21-4451-b09b-26076d4d4099.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.054,
+                    0.018,
                     0.0,
                     0.0
                 ],
@@ -13816,6 +14019,14 @@
                 "label": "fra",
                 "metagame": "147",
                 "name": "Reality Fracture",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-11-13",
+                "decks": 2,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
                 "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
             }
         ],

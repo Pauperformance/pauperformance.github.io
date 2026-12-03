@@ -21,13 +21,13 @@
         "Combo"
     ],
     "last_appearance": {
-        "date": "2026-11-02",
+        "date": "2026-11-30",
         "metagame": {
-            "date": "2026-10-02",
+            "date": "2026-11-13",
             "decks": null,
-            "label": "fra",
-            "metagame": "147",
-            "name": "Reality Fracture",
+            "label": "trk",
+            "metagame": "148",
+            "name": "Star Trek",
             "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
         },
         "py/object": "pauperformance_bot.entity.api.archetype.Appearance"
@@ -927,6 +927,141 @@
                         1
                     ]
                 }
+            },
+            "148": {
+                "main": {
+                    "Baleful Strix": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Blood Fountain": [
+                        1,
+                        1
+                    ],
+                    "Cryogen Relic": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Drossforge Bridge": [
+                        1,
+                        1
+                    ],
+                    "Great Furnace": [
+                        1
+                    ],
+                    "HYDRA Assault Robot": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Island": [
+                        1
+                    ],
+                    "Mistvault Bridge": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Reckoner's Bargain": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Refurbished Familiar": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Retraction Helix": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Scale of Chiss-Goria": [
+                        1
+                    ],
+                    "Seat of the Synod": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Silverbluff Bridge": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Steelfin Whale": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Thoughtcast": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Tooth of Chiss-Goria": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Tormod's Crypt": [
+                        1,
+                        1
+                    ],
+                    "Utrom Monitor": [
+                        1,
+                        1
+                    ],
+                    "Vault of Whispers": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ]
+                },
+                "side": {
+                    "Arms of Hadar": [
+                        1,
+                        1
+                    ],
+                    "Envelop": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Extract a Confession": [
+                        1,
+                        1
+                    ],
+                    "Hydroblast": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Mind Extraction": [
+                        1
+                    ],
+                    "Pyroblast": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Unexpected Fangs": [
+                        1
+                    ]
+                }
             }
         },
         "cards": {
@@ -1157,6 +1292,12 @@
                 "link": "https://scryfall.com/card/aer/39/metallic-rebuke",
                 "preview": "https://cards.scryfall.io/normal/front/f/7/f712ac26-dca4-459b-84c1-010597007f60.jpg",
                 "type_line": "Instant"
+            },
+            "Mind Extraction": {
+                "banned": false,
+                "link": "https://scryfall.com/card/apc/42/mind-extraction",
+                "preview": "https://cards.scryfall.io/normal/front/7/d/7d77ddcc-e66b-4036-8a55-ec42953918d1.jpg",
+                "type_line": "Sorcery"
             },
             "Mirran Spy": {
                 "banned": false,
@@ -1402,7 +1543,7 @@
         "era_start": null,
         "first_date": "2023-12-12",
         "last_date": "2025-03-23",
-        "later_decks": 6,
+        "later_decks": 7,
         "main": [
             {
                 "at_least": [
@@ -2514,6 +2655,14 @@
                 "label": "fra",
                 "metagame": "147",
                 "name": "Reality Fracture",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-11-13",
+                "decks": 1,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
                 "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
             }
         ],
