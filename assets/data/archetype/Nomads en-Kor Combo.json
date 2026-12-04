@@ -22,13 +22,13 @@
         "Combo"
     ],
     "last_appearance": {
-        "date": "2026-11-10",
+        "date": "2026-12-03",
         "metagame": {
-            "date": "2026-10-02",
+            "date": "2026-11-13",
             "decks": null,
-            "label": "fra",
-            "metagame": "147",
-            "name": "Reality Fracture",
+            "label": "trk",
+            "metagame": "148",
+            "name": "Star Trek",
             "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
         },
         "py/object": "pauperformance_bot.entity.api.archetype.Appearance"
@@ -337,6 +337,143 @@
                         4
                     ]
                 }
+            },
+            "148": {
+                "main": {
+                    "Balustrade Spy": [
+                        1
+                    ],
+                    "Citadel Gate": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Daru Spiritualist": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Deceptive Landscape": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Devour Flesh": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Duress": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Fanatical Offering": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Forest": [
+                        1,
+                        1
+                    ],
+                    "Khalni Garden": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Lembas": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Nihil Spellbomb": [
+                        1,
+                        1
+                    ],
+                    "Nomads en-Kor": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Orzhov Basilica": [
+                        1
+                    ],
+                    "Plains": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Sagu Wildling": [
+                        1
+                    ],
+                    "Selesnya Sanctuary": [
+                        1
+                    ],
+                    "Sheltering Word": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Spirit en-Kor": [
+                        1,
+                        1
+                    ],
+                    "Swamp": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Task Force": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Transmutation": [
+                        1
+                    ],
+                    "Wedding Invitation": [
+                        1
+                    ]
+                },
+                "side": {
+                    "Apostle's Blessing": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Crawl from the Cellar": [
+                        1
+                    ],
+                    "Mogis's Favor": [
+                        1
+                    ],
+                    "Nihil Spellbomb": [
+                        1,
+                        1
+                    ],
+                    "Orim's Cure": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Snuff Out": [
+                        1,
+                        1,
+                        1
+                    ]
+                }
             }
         },
         "cards": {
@@ -515,12 +652,12 @@
                 "type_line": "Artifact"
             }
         },
-        "decks": 8,
+        "decks": 9,
         "ended_by_bans": [],
         "era_end": null,
         "era_start": null,
         "first_date": "2026-07-02",
-        "last_date": "2026-11-10",
+        "last_date": "2026-12-03",
         "later_decks": 0,
         "main": [
             {
@@ -608,9 +745,9 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.625
+                    0.667
                 ],
-                "average": 3.6,
+                "average": 3.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/wwk/138/khalni-garden",
                 "name": "Khalni Garden",
@@ -624,9 +761,9 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.75
+                    0.667
                 ],
-                "average": 3.8,
+                "average": 3.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/ltr/243/lembas",
                 "name": "Lembas",
@@ -672,9 +809,9 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.75
+                    0.667
                 ],
-                "average": 3.8,
+                "average": 3.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/avr/192/sheltering-word",
                 "name": "Sheltering Word",
@@ -704,7 +841,7 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.125
+                    0.111
                 ],
                 "average": 3.1,
                 "banned": false,
@@ -719,7 +856,7 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.875,
+                    0.889,
                     0.0
                 ],
                 "average": 2.9,
@@ -735,10 +872,10 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.375,
-                    0.375
+                    0.333,
+                    0.333
                 ],
-                "average": 2.8,
+                "average": 2.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/som/187/nihil-spellbomb",
                 "name": "Nihil Spellbomb",
@@ -782,11 +919,11 @@
             {
                 "at_least": [
                     1.0,
-                    0.125,
+                    0.222,
                     0.0,
                     0.0
                 ],
-                "average": 1.1,
+                "average": 1.2,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/294/forest",
                 "name": "Forest",
@@ -845,7 +982,7 @@
             },
             {
                 "at_least": [
-                    0.5,
+                    0.444,
                     0.0,
                     0.0,
                     0.0
@@ -861,7 +998,7 @@
             },
             {
                 "at_least": [
-                    0.25,
+                    0.333,
                     0.0,
                     0.0,
                     0.0
@@ -877,7 +1014,7 @@
             },
             {
                 "at_least": [
-                    0.25,
+                    0.333,
                     0.0,
                     0.0,
                     0.0
@@ -893,6 +1030,14 @@
             }
         ],
         "metagames": [
+            {
+                "date": "2026-11-13",
+                "decks": 1,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
             {
                 "date": "2026-10-02",
                 "decks": 5,
@@ -933,9 +1078,9 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.875
+                    0.778
                 ],
-                "average": 3.9,
+                "average": 3.8,
                 "banned": false,
                 "link": "https://scryfall.com/card/mmq/162/snuff-out",
                 "name": "Snuff Out",
@@ -946,10 +1091,10 @@
             },
             {
                 "at_least": [
-                    0.625,
-                    0.625,
-                    0.625,
-                    0.625
+                    0.667,
+                    0.667,
+                    0.667,
+                    0.667
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -962,8 +1107,8 @@
             },
             {
                 "at_least": [
-                    0.625,
-                    0.625,
+                    0.667,
+                    0.667,
                     0.0,
                     0.0
                 ],
@@ -978,7 +1123,7 @@
             },
             {
                 "at_least": [
-                    0.625,
+                    0.667,
                     0.0,
                     0.0,
                     0.0
@@ -994,9 +1139,9 @@
             },
             {
                 "at_least": [
-                    0.375,
-                    0.375,
-                    0.375,
+                    0.333,
+                    0.333,
+                    0.333,
                     0.0
                 ],
                 "average": 3.0,
@@ -1010,10 +1155,10 @@
             },
             {
                 "at_least": [
-                    0.375,
-                    0.375,
-                    0.375,
-                    0.375
+                    0.333,
+                    0.333,
+                    0.333,
+                    0.333
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -1026,7 +1171,7 @@
             },
             {
                 "at_least": [
-                    0.125,
+                    0.222,
                     0.0,
                     0.0,
                     0.0
@@ -1081,6 +1226,14 @@
                 "label": "fra",
                 "metagame": "147",
                 "name": "Reality Fracture",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-11-13",
+                "decks": 1,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
                 "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
             }
         ],
