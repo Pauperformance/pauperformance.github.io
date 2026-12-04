@@ -1268,7 +1268,8 @@ function RecentVideosSection() {
   const { live: youtube, unknown: unknownLives } = useLiveYouTube(hiddenCreators)
   // the languages of the visitor's Watch settings apply to the streams too (none: all)
   const langs = useMemo(() => new Set(getSettings().content.languages), [])
-  const langAllowed = code => languageAllowed(langs, code)
+  // a creator with no known language (no videos yet) is always shown
+  const langAllowed = code => !code || languageAllowed(langs, code)
   const live = streams
     ? channels.filter(c => streams[c.login] && langAllowed(c.language)).sort((a, b) => (streams[b.login].viewers ?? 0) - (streams[a.login].viewers ?? 0))
     : []
