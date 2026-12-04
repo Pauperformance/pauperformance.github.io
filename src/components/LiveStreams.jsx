@@ -435,8 +435,8 @@ export default function LiveStreams({ hidden, youtube: youtubeLive, languages = 
   const { channels, streams, details, minute } = useLiveStreams(hidden)
   if (!streams) return <p className="text-gray-400 text-sm py-8 text-center">Checking who is live…</p>
 
-  const youtube = youtubeLive.filter(v => languageAllowed(languages, v.creatorLanguage))
-  const live = channels.filter(c => streams[c.login] && languageAllowed(languages, c.language)).sort((a, b) => (streams[b.login].viewers ?? 0) - (streams[a.login].viewers ?? 0))
+  const youtube = youtubeLive.filter(v => !v.creatorLanguage || languageAllowed(languages, v.creatorLanguage))
+  const live = channels.filter(c => streams[c.login] && (!c.language || languageAllowed(languages, c.language))).sort((a, b) => (streams[b.login].viewers ?? 0) - (streams[a.login].viewers ?? 0))
 
   const total = live.length + youtube.length
 
