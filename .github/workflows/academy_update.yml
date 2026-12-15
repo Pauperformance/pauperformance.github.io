@@ -78,6 +78,25 @@ jobs:
         python -m pip install --upgrade pip setuptools wheel
         python -m pip install ./myr
 
+    # Myr's Scryfall lookups (one pickle per card, first prints), the card index
+    # of each set and the video export manifest survive between runs: the runner
+    # is fresh every time and would otherwise ask Scryfall about every card again
+    # and download every video doc again. The list of cards absent from Scryfall
+    # (scryfall_absent_cards.json) is deliberately NOT cached: it is re-checked
+    # on every run. To start from scratch, bump v1. The key changes with
+    # scryfall.py; the video export invalidates itself (EXPORT_VERSION).
+    - name: Restore Myr cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          venv/resources/cache/scryfall_cards
+          venv/resources/cache/scryfall_first_prints.json
+          venv/resources/cache/cards_index
+          venv/resources/cache/video_export
+        key: myr-cache-v1-${{ hashFiles('myr/pauperformance_bot/service/mtg/scryfall.py') }}-${{ github.run_id }}
+        restore-keys: |
+          myr-cache-v1-${{ hashFiles('myr/pauperformance_bot/service/mtg/scryfall.py') }}-
+
     # The tasks below run from the workspace root, so that Python imports
     # the installed package rather than the source tree in ./myr.
     # Sideboard guides come from a Google Sheet and are read by
@@ -144,6 +163,18 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
         fi
+
+    # Also after a failed run: what it already looked up is not lost.
+    - name: Save Myr cache
+      if: always()
+      uses: actions/cache/save@v4
+      with:
+        path: |
+          venv/resources/cache/scryfall_cards
+          venv/resources/cache/scryfall_first_prints.json
+          venv/resources/cache/cards_index
+          venv/resources/cache/video_export
+        key: myr-cache-v1-${{ hashFiles('myr/pauperformance_bot/service/mtg/scryfall.py') }}-${{ github.run_id }}
 
     outputs:
       changed: ${{ steps.push.outputs.changed }}
