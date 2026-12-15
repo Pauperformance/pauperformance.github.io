@@ -24,13 +24,13 @@
         "Midrange"
     ],
     "last_appearance": {
-        "date": "2026-07-04",
+        "date": "2026-12-13",
         "metagame": {
-            "date": "2026-06-29",
+            "date": "2026-11-13",
             "decks": null,
-            "label": "BNR",
-            "metagame": "143",
-            "name": "Banned & Restricted Announcement",
+            "label": "trk",
+            "metagame": "148",
+            "name": "Star Trek",
             "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
         },
         "py/object": "pauperformance_bot.entity.api.archetype.Appearance"
@@ -792,9 +792,160 @@
                         1
                     ]
                 }
+            },
+            "144": {
+                "main": {},
+                "side": {}
+            },
+            "145": {
+                "main": {},
+                "side": {}
+            },
+            "146": {
+                "main": {},
+                "side": {}
+            },
+            "147": {
+                "main": {},
+                "side": {}
+            },
+            "148": {
+                "main": {
+                    "Armadillo Cloak": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Basilisk Gate": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Citadel Gate": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Forest": [
+                        1,
+                        1
+                    ],
+                    "Gatecreeper Vine": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Guardian of the Guildpact": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Heap Gate": [
+                        1,
+                        1
+                    ],
+                    "Journey to Nowhere": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Malevolent Rumble": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Manor Gate": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Outlaw Medic": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Plains": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Prismatic Strands": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Sacred Cat": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Selesnya Guildgate": [
+                        1,
+                        1
+                    ],
+                    "Something Worth Saving": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Thraben Charm": [
+                        1,
+                        1,
+                        1
+                    ]
+                },
+                "side": {
+                    "Ancient Grudge": [
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "Breath Weapon": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Duress": [
+                        1,
+                        1
+                    ],
+                    "Faerie Macabre": [
+                        1,
+                        1,
+                        1
+                    ],
+                    "Ferocity of the Hunt": [
+                        1
+                    ],
+                    "Pulse of Murasa": [
+                        1
+                    ],
+                    "Thraben Charm": [
+                        1
+                    ]
+                }
             }
         },
         "cards": {
+            "Ancient Grudge": {
+                "banned": false,
+                "link": "https://scryfall.com/card/tsp/143/ancient-grudge",
+                "preview": "https://cards.scryfall.io/normal/front/8/9/89cbad1f-4f16-4d5f-a485-5bf950565216.jpg",
+                "type_line": "Instant"
+            },
             "Armadillo Cloak": {
                 "banned": false,
                 "link": "https://scryfall.com/card/inv/229/armadillo-cloak",
@@ -829,6 +980,12 @@
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/49/blue-elemental-blast",
                 "preview": "https://cards.scryfall.io/normal/front/2/0/20d666ef-39bf-4fbf-8201-5f1056539da2.jpg",
+                "type_line": "Instant"
+            },
+            "Breath Weapon": {
+                "banned": false,
+                "link": "https://scryfall.com/card/clb/165/breath-weapon",
+                "preview": "https://cards.scryfall.io/normal/front/0/1/0174e40a-0ef5-4439-91e6-3fc39f482520.jpg",
                 "type_line": "Instant"
             },
             "Cache Grab": {
@@ -867,6 +1024,12 @@
                 "preview": "https://cards.scryfall.io/normal/front/a/d/ad9723a1-7c5f-49ea-a8c6-24ee572d839f.jpg",
                 "type_line": "Creature \u2014 Human Cleric"
             },
+            "Duress": {
+                "banned": false,
+                "link": "https://scryfall.com/card/usg/132/duress",
+                "preview": "https://cards.scryfall.io/normal/front/c/a/ca367f49-0f4a-4b7f-8104-851893fbcd8a.jpg",
+                "type_line": "Sorcery"
+            },
             "Dust to Dust": {
                 "banned": false,
                 "link": "https://scryfall.com/card/drk/5/dust-to-dust",
@@ -884,6 +1047,12 @@
                 "link": "https://scryfall.com/card/shm/66/faerie-macabre",
                 "preview": "https://cards.scryfall.io/normal/front/e/a/ead8befa-27dd-4ec4-b317-1c231407e0ac.jpg",
                 "type_line": "Creature \u2014 Faerie Rogue"
+            },
+            "Ferocity of the Hunt": {
+                "banned": false,
+                "link": "https://scryfall.com/card/fra/134/ferocity-of-the-hunt",
+                "preview": "https://cards.scryfall.io/normal/front/a/9/a9793ce9-5a0b-41fe-b9ad-02f6f7da2481.jpg",
+                "type_line": "Enchantment \u2014 Aura"
             },
             "Flaring Pain": {
                 "banned": false,
@@ -1053,6 +1222,12 @@
                 "preview": "https://cards.scryfall.io/normal/front/d/c/dc0517ca-b271-49a1-a286-c20f4e5b9309.jpg",
                 "type_line": "Creature \u2014 Dwarf Warlock"
             },
+            "Something Worth Saving": {
+                "banned": false,
+                "link": "https://scryfall.com/card/fra/114/something-worth-saving",
+                "preview": "https://cards.scryfall.io/normal/front/0/2/02ee7817-40af-4fcf-a2df-eb218b669281.jpg",
+                "type_line": "Instant"
+            },
             "Standard Bearer": {
                 "banned": false,
                 "link": "https://scryfall.com/card/apc/18/standard-bearer",
@@ -1072,12 +1247,12 @@
                 "type_line": "Instant"
             }
         },
-        "decks": 10,
+        "decks": 11,
         "ended_by_bans": [],
         "era_end": null,
         "era_start": null,
         "first_date": "2026-02-22",
-        "last_date": "2026-07-04",
+        "last_date": "2026-12-13",
         "later_decks": 0,
         "main": [
             {
@@ -1116,8 +1291,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.9,
-                    0.9
+                    0.909,
+                    0.909
                 ],
                 "average": 3.8,
                 "banned": false,
@@ -1197,7 +1372,7 @@
                     1.0,
                     1.0,
                     1.0,
-                    0.8
+                    0.818
                 ],
                 "average": 3.8,
                 "banned": false,
@@ -1226,12 +1401,12 @@
             },
             {
                 "at_least": [
-                    0.9,
-                    0.9,
-                    0.5,
-                    0.5
+                    0.909,
+                    0.909,
+                    0.545,
+                    0.545
                 ],
-                "average": 3.1,
+                "average": 3.2,
                 "banned": false,
                 "link": "https://scryfall.com/card/inv/229/armadillo-cloak",
                 "name": "Armadillo Cloak",
@@ -1242,12 +1417,12 @@
             },
             {
                 "at_least": [
-                    0.9,
-                    0.9,
-                    0.9,
-                    0.9
+                    0.909,
+                    0.909,
+                    0.909,
+                    0.818
                 ],
-                "average": 4.0,
+                "average": 3.9,
                 "banned": false,
                 "link": "https://scryfall.com/card/mh3/45/thraben-charm",
                 "name": "Thraben Charm",
@@ -1258,10 +1433,10 @@
             },
             {
                 "at_least": [
-                    0.7,
-                    0.7,
-                    0.7,
-                    0.6
+                    0.636,
+                    0.636,
+                    0.636,
+                    0.545
                 ],
                 "average": 3.9,
                 "banned": false,
@@ -1274,10 +1449,10 @@
             },
             {
                 "at_least": [
-                    0.7,
-                    0.7,
-                    0.7,
-                    0.7
+                    0.636,
+                    0.636,
+                    0.636,
+                    0.636
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -1292,7 +1467,7 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.3,
+                    0.273,
                     0.0
                 ],
                 "average": 2.3,
@@ -1307,7 +1482,7 @@
             {
                 "at_least": [
                     1.0,
-                    0.9,
+                    0.909,
                     0.0,
                     0.0
                 ],
@@ -1324,10 +1499,10 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.1,
+                    0.182,
                     0.0
                 ],
-                "average": 2.1,
+                "average": 2.2,
                 "banned": false,
                 "link": "https://scryfall.com/card/lea/286/plains",
                 "name": "Plains",
@@ -1340,8 +1515,8 @@
                 "at_least": [
                     1.0,
                     1.0,
-                    0.1,
-                    0.1
+                    0.091,
+                    0.091
                 ],
                 "average": 2.2,
                 "banned": false,
@@ -1354,12 +1529,12 @@
             },
             {
                 "at_least": [
-                    0.3,
-                    0.3,
-                    0.3,
-                    0.2
+                    0.364,
+                    0.364,
+                    0.364,
+                    0.273
                 ],
-                "average": 3.7,
+                "average": 3.8,
                 "banned": false,
                 "link": "https://scryfall.com/card/rtr/124/gatecreeper-vine",
                 "name": "Gatecreeper Vine",
@@ -1370,8 +1545,8 @@
             },
             {
                 "at_least": [
-                    0.3,
-                    0.2,
+                    0.273,
+                    0.182,
                     0.0,
                     0.0
                 ],
@@ -1386,8 +1561,8 @@
             },
             {
                 "at_least": [
-                    0.2,
-                    0.2,
+                    0.182,
+                    0.182,
                     0.0,
                     0.0
                 ],
@@ -1402,10 +1577,10 @@
             },
             {
                 "at_least": [
-                    0.2,
-                    0.1,
-                    0.1,
-                    0.1
+                    0.182,
+                    0.091,
+                    0.091,
+                    0.091
                 ],
                 "average": 2.5,
                 "banned": false,
@@ -1418,10 +1593,10 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.091
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -1434,8 +1609,8 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1450,8 +1625,8 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1466,9 +1641,9 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
+                    0.091,
                     0.0
                 ],
                 "average": 3.0,
@@ -1482,10 +1657,10 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.091
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -1495,9 +1670,33 @@
                 "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
                 "type_line": "Creature \u2014 Angel Cleric",
                 "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.091
+                ],
+                "average": 4.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/fra/114/something-worth-saving",
+                "name": "Something Worth Saving",
+                "preview": "https://cards.scryfall.io/normal/front/0/2/02ee7817-40af-4fcf-a2df-eb218b669281.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
             }
         ],
         "metagames": [
+            {
+                "date": "2026-11-13",
+                "decks": 1,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
             {
                 "date": "2026-06-29",
                 "decks": 1,
@@ -1543,10 +1742,10 @@
         "side": [
             {
                 "at_least": [
-                    0.8,
-                    0.8,
-                    0.8,
-                    0.4
+                    0.727,
+                    0.727,
+                    0.727,
+                    0.364
                 ],
                 "average": 3.5,
                 "banned": false,
@@ -1559,10 +1758,10 @@
             },
             {
                 "at_least": [
-                    0.9,
-                    0.9,
-                    0.8,
-                    0.3
+                    0.818,
+                    0.818,
+                    0.727,
+                    0.273
                 ],
                 "average": 3.2,
                 "banned": false,
@@ -1575,9 +1774,9 @@
             },
             {
                 "at_least": [
-                    0.6,
-                    0.5,
-                    0.1,
+                    0.545,
+                    0.455,
+                    0.091,
                     0.0
                 ],
                 "average": 2.0,
@@ -1591,10 +1790,10 @@
             },
             {
                 "at_least": [
-                    0.5,
-                    0.5,
-                    0.3,
-                    0.2
+                    0.455,
+                    0.455,
+                    0.273,
+                    0.182
                 ],
                 "average": 3.0,
                 "banned": false,
@@ -1607,10 +1806,10 @@
             },
             {
                 "at_least": [
-                    0.4,
-                    0.4,
-                    0.3,
-                    0.3
+                    0.364,
+                    0.364,
+                    0.273,
+                    0.273
                 ],
                 "average": 3.5,
                 "banned": false,
@@ -1623,8 +1822,8 @@
             },
             {
                 "at_least": [
-                    0.4,
-                    0.2,
+                    0.364,
+                    0.182,
                     0.0,
                     0.0
                 ],
@@ -1639,8 +1838,8 @@
             },
             {
                 "at_least": [
-                    0.4,
-                    0.2,
+                    0.364,
+                    0.182,
                     0.0,
                     0.0
                 ],
@@ -1655,7 +1854,23 @@
             },
             {
                 "at_least": [
-                    0.3,
+                    0.273,
+                    0.273,
+                    0.182,
+                    0.0
+                ],
+                "average": 2.7,
+                "banned": false,
+                "link": "https://scryfall.com/card/shm/66/faerie-macabre",
+                "name": "Faerie Macabre",
+                "preview": "https://cards.scryfall.io/normal/front/e/a/ead8befa-27dd-4ec4-b317-1c231407e0ac.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Creature \u2014 Faerie Rogue",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.273,
                     0.0,
                     0.0,
                     0.0
@@ -1671,8 +1886,8 @@
             },
             {
                 "at_least": [
-                    0.3,
-                    0.2,
+                    0.273,
+                    0.182,
                     0.0,
                     0.0
                 ],
@@ -1687,28 +1902,12 @@
             },
             {
                 "at_least": [
-                    0.2,
-                    0.2,
-                    0.1,
+                    0.273,
+                    0.091,
+                    0.091,
                     0.0
                 ],
-                "average": 2.5,
-                "banned": false,
-                "link": "https://scryfall.com/card/shm/66/faerie-macabre",
-                "name": "Faerie Macabre",
-                "preview": "https://cards.scryfall.io/normal/front/e/a/ead8befa-27dd-4ec4-b317-1c231407e0ac.jpg",
-                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
-                "type_line": "Creature \u2014 Faerie Rogue",
-                "typical": 0
-            },
-            {
-                "at_least": [
-                    0.2,
-                    0.1,
-                    0.1,
-                    0.0
-                ],
-                "average": 2.0,
+                "average": 1.7,
                 "banned": false,
                 "link": "https://scryfall.com/card/ogw/141/pulse-of-murasa",
                 "name": "Pulse of Murasa",
@@ -1719,8 +1918,24 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.091
+                ],
+                "average": 4.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/tsp/143/ancient-grudge",
+                "name": "Ancient Grudge",
+                "preview": "https://cards.scryfall.io/normal/front/8/9/89cbad1f-4f16-4d5f-a485-5bf950565216.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1735,8 +1950,8 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1751,10 +1966,10 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.091
                 ],
                 "average": 4.0,
                 "banned": false,
@@ -1767,8 +1982,24 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
+                    0.091,
+                    0.0
+                ],
+                "average": 3.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/clb/165/breath-weapon",
+                "name": "Breath Weapon",
+                "preview": "https://cards.scryfall.io/normal/front/0/1/0174e40a-0ef5-4439-91e6-3fc39f482520.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1783,8 +2014,8 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1799,8 +2030,24 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
+                    0.0,
+                    0.0
+                ],
+                "average": 2.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/usg/132/duress",
+                "name": "Duress",
+                "preview": "https://cards.scryfall.io/normal/front/c/a/ca367f49-0f4a-4b7f-8104-851893fbcd8a.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Sorcery",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1815,8 +2062,24 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "average": 1.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/fra/134/ferocity-of-the-hunt",
+                "name": "Ferocity of the Hunt",
+                "preview": "https://cards.scryfall.io/normal/front/a/9/a9793ce9-5a0b-41fe-b9ad-02f6f7da2481.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Enchantment \u2014 Aura",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1831,7 +2094,7 @@
             },
             {
                 "at_least": [
-                    0.1,
+                    0.091,
                     0.0,
                     0.0,
                     0.0
@@ -1847,8 +2110,8 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
                     0.0,
                     0.0
                 ],
@@ -1863,7 +2126,7 @@
             },
             {
                 "at_least": [
-                    0.1,
+                    0.091,
                     0.0,
                     0.0,
                     0.0
@@ -1879,9 +2142,9 @@
             },
             {
                 "at_least": [
-                    0.1,
-                    0.1,
-                    0.1,
+                    0.091,
+                    0.091,
+                    0.091,
                     0.0
                 ],
                 "average": 3.0,
@@ -1889,6 +2152,22 @@
                 "link": "https://scryfall.com/card/neo/211/tamiyos-safekeeping",
                 "name": "Tamiyo's Safekeeping",
                 "preview": "https://cards.scryfall.io/normal/front/f/d/fd4b7ee2-de65-4288-872d-486065a4f226.jpg",
+                "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
+                "type_line": "Instant",
+                "typical": 0
+            },
+            {
+                "at_least": [
+                    0.091,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "average": 1.0,
+                "banned": false,
+                "link": "https://scryfall.com/card/mh3/45/thraben-charm",
+                "name": "Thraben Charm",
+                "preview": "https://cards.scryfall.io/normal/front/d/d/dd28a646-f38f-4cdf-948c-969cd979e5e6.jpg",
                 "py/object": "pauperformance_bot.entity.api.archetype.TypicalCard",
                 "type_line": "Instant",
                 "typical": 0
@@ -1942,6 +2221,46 @@
                 "label": "BNR",
                 "metagame": "143",
                 "name": "Banned & Restricted Announcement",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-08-14",
+                "decks": 0,
+                "label": "hob",
+                "metagame": "144",
+                "name": "The Hobbit",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-09-02",
+                "decks": 0,
+                "label": "slz",
+                "metagame": "145",
+                "name": "The Zeta Set",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-09-23",
+                "decks": 0,
+                "label": "BNR",
+                "metagame": "146",
+                "name": "Banned & Restricted Announcement",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-10-02",
+                "decks": 0,
+                "label": "fra",
+                "metagame": "147",
+                "name": "Reality Fracture",
+                "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
+            },
+            {
+                "date": "2026-11-13",
+                "decks": 1,
+                "label": "trk",
+                "metagame": "148",
+                "name": "Star Trek",
                 "py/object": "pauperformance_bot.entity.api.archetype.MetagameRef"
             }
         ],
